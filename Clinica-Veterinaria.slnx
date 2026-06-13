@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Clinica-Veterinaria/Veterinaria.Models.csproj" />
+  <Project Path="Veterinaria.ap/Veterinaria.ap.csproj" />
+</Solution>

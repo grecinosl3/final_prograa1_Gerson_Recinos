@@ -1,0 +1,38 @@
+Mapa Mental 
+
+Para plantear la solución primero se pensó en las operaciones requeridas, luego de eso se pensó en la base de datos que se utilizaría y en este caso es la de sql server, porque es la que hemos venido trabajando y es la que mejor manejo. 
+Luego de esto se creo la tabla de mascotas para poder mandar los archivos de c# a la base de datos 
+
+Comentarios
+Utiliza los paquetes de Dotnet para poder conectarme a mi base de datos,
+
+dotnet add package Microsoft.Data.Sqlite
+dotnet add package Dapper
+
+En lo modificadores de acceso en la parte de la conexión se utilizo private, asi mismo la mayor parte del proyecto esta en modificador public lo cual es de ayuda para poder correr el proyecto 
+
+
+Asistencia IA
+Ocupe la Inteligencia artificial que es Gemini; en primer lugar para que me ayudara con el diseño que tenia que tener el proyecto
+
+Primero ocupe de referencia el proyecto hecho en clase de estudiante y lo fui modificando poco a poco.
+
+La ia me ayudo en la parte de base de datos, mas específicamente en la parte de buscar mascotas pro nombre y mostrar la mascota con mayor peso. 
+
+Ahora la otra parte, como mencione anteriormente se utilizo de base la plantilla que realizamos en clase 
+
+
+
+
+SERIE III
+Al ejecutarlo no deja porque da error 
+
+En primer lugar nos falta las variables de get y set
+En el constructor asignamos 3 variables pero tipo no lo usamos en ningún lado 
+otro error es en Mostrar() hace falta una comilla esto es un error de sintaxis
+
+Mejoraria porque le asignamos una clase y esto mejora la seguridad por ejemplo si el usuario da un teclazo por equivocación esto se defiende sola 
+
+Recomendaria que sea una clase por ejemplo en la seria II se utiliza dapper y si en este también ya no es necesario hacer un struct que es una estructura en programación 
+
+tostring() nos sirve para cambiar una variable de entero a texto en este ejemplo se utilizaría convertiendo la edad en un texto.

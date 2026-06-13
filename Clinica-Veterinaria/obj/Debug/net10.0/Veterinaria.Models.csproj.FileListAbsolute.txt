@@ -1,0 +1,13 @@
+C:\Users\Gerson\Desktop\Programacion I\Clinica-Veterinaria\Clinica-Veterinaria\obj\Debug\net10.0\Veterinaria.Models.csproj.AssemblyReference.cache
+C:\Users\Gerson\Desktop\Programacion I\Clinica-Veterinaria\Clinica-Veterinaria\obj\Debug\net10.0\Veterinaria.Models.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Gerson\Desktop\Programacion I\Clinica-Veterinaria\Clinica-Veterinaria\obj\Debug\net10.0\Veterinaria.Models.AssemblyInfoInputs.cache
+C:\Users\Gerson\Desktop\Programacion I\Clinica-Veterinaria\Clinica-Veterinaria\obj\Debug\net10.0\Veterinaria.Models.AssemblyInfo.cs
+C:\Users\Gerson\Desktop\Programacion I\Clinica-Veterinaria\Clinica-Veterinaria\obj\Debug\net10.0\Veterinaria.Models.csproj.CoreCompileInputs.cache
+C:\Users\Gerson\Desktop\Programacion I\Clinica-Veterinaria\Clinica-Veterinaria\obj\Debug\net10.0\Veterinaria.Models.sourcelink.json
+C:\Users\Gerson\Desktop\Programacion I\Clinica-Veterinaria\Clinica-Veterinaria\bin\Debug\net10.0\Veterinaria.Models.deps.json
+C:\Users\Gerson\Desktop\Programacion I\Clinica-Veterinaria\Clinica-Veterinaria\bin\Debug\net10.0\Veterinaria.Models.dll
+C:\Users\Gerson\Desktop\Programacion I\Clinica-Veterinaria\Clinica-Veterinaria\bin\Debug\net10.0\Veterinaria.Models.pdb
+C:\Users\Gerson\Desktop\Programacion I\Clinica-Veterinaria\Clinica-Veterinaria\obj\Debug\net10.0\Veterinaria.Models.dll
+C:\Users\Gerson\Desktop\Programacion I\Clinica-Veterinaria\Clinica-Veterinaria\obj\Debug\net10.0\refint\Veterinaria.Models.dll
+C:\Users\Gerson\Desktop\Programacion I\Clinica-Veterinaria\Clinica-Veterinaria\obj\Debug\net10.0\Veterinaria.Models.pdb
+C:\Users\Gerson\Desktop\Programacion I\Clinica-Veterinaria\Clinica-Veterinaria\obj\Debug\net10.0\ref\Veterinaria.Models.dll
