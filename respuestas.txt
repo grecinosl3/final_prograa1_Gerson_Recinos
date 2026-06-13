@@ -27,12 +27,12 @@ Ahora la otra parte, como mencione anteriormente se utilizo de base la plantilla
 SERIE III
 Al ejecutarlo no deja porque da error 
 
-En primer lugar nos falta las variables de get y set
+1. En primer lugar nos falta las variables de get y set
 En el constructor asignamos 3 variables pero tipo no lo usamos en ningún lado 
 otro error es en Mostrar() hace falta una comilla esto es un error de sintaxis
 
-Mejoraria porque le asignamos una clase y esto mejora la seguridad por ejemplo si el usuario da un teclazo por equivocación esto se defiende sola 
+2. Mejoraria porque le asignamos una clase y esto mejora la seguridad por ejemplo si el usuario da un teclazo por equivocación esto se defiende sola 
 
-Recomendaria que sea una clase por ejemplo en la seria II se utiliza dapper y si en este también ya no es necesario hacer un struct que es una estructura en programación 
+3. Recomendaria que sea una clase por ejemplo en la seria II se utiliza dapper y si en este también ya no es necesario hacer un struct que es una estructura en programación 
 
-tostring() nos sirve para cambiar una variable de entero a texto en este ejemplo se utilizaría convertiendo la edad en un texto.
+4. tostring() nos sirve para cambiar una variable de entero a texto en este ejemplo se utilizaría convertiendo la edad en un texto.
